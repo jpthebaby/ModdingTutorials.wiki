@@ -1,5 +1,5 @@
 **Home**
-* Modding Resources
+* [Modding Resources](https://github.com/jpthebaby/ModdingTutorials/wiki#modding-resources)
      * [Blender Plugins](https://github.com/jpthebaby/ModdingTutorials/wiki/Blender-Plugins)
      * [UModel UE4 + UE5](https://github.com/jpthebaby/ModdingTutorials/wiki/UModel)
      * [Custom Unreal Engines](https://github.com/jpthebaby/ModdingTutorials/wiki/Custom-Unreal-Engines)
