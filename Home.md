@@ -22,7 +22,7 @@ More will be added ASAP. Some will be in Video Tutorial and some will be in Docu
 # Modding Resources
 _(More tools + links will be shared ASAP)_
 
-*[Blender Plugins](https://github.com/jpthebaby/ModdingTutorials/wiki/Blender-Plugins)
+* [Blender Plugins](https://github.com/jpthebaby/ModdingTutorials/wiki/Blender-Plugins)
 * [UModel UE4 + UE5](https://github.com/jpthebaby/ModdingTutorials/wiki/UModel)
 * [Custom Unreal Engines](https://github.com/jpthebaby/ModdingTutorials/wiki/Custom-Unreal-Engines)
 * UnrealPak
