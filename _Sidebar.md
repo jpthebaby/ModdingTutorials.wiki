@@ -1,3 +1,3 @@
 **Home**
 * [Modding Resources](https://github.com/jpthebaby/ModdingTutorials/wiki#modding-resources)
-* [Additional Tools](https://github.com/jpthebaby/ModdingTutorials/wiki#additional-ools)
+* [Additional Tools](https://github.com/jpthebaby/ModdingTutorials/wiki#additional-tools)
