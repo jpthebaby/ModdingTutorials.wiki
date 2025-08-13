@@ -29,7 +29,7 @@ Some may include extra tools, tweaks, or settings tailored for certain workflows
 ---
 
 ## 📢 Notes  
-- All builds require **Visual Studio** with the necessary Unreal Engine components installed.  
+- Some builds require **Visual Studio** with the necessary Unreal Engine components installed. Espically for Stock Engines.  
 - It’s recommended to **use separate projects for each engine version** to avoid conflicts between different games and setups.  
 
 ---
