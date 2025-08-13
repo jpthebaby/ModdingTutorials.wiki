@@ -1,33 +1,40 @@
-# Tutorials Guides & Videos
-More will be added ASAP. Some will be in Video Tutorial and some will be in Documentation.
+# 📚 Tutorials, Guides & Videos  
 
-* Marvel Spider-Man Remastered (Texture Modding Video)
-* Demon Slayer Hinokami Chronicles 1 (Texture Modding Video)
-* Demon Slayer Hinokami Chronicles 1 (Character Swap Modding Video)
-* Demon Slayer Hinokami Chronicles 2 (Texture Modding Guide)
-* Demon Slayer Hinokami Chronicles 2 (Mesh Swapping Guide)
+More content will be added **ASAP**.  
+Some will be in **Video Tutorial** format 🎥, and others will be **Documentation** 📄.  
 
-***
+---
 
-# Modding Resources
-_(More tools + links will be shared ASAP)_
+## 🎥 Current Tutorials  
 
-* [Blender Plugins](https://github.com/jpthebaby/ModdingTutorials/wiki/Blender-Plugins)
-* [UModel UE4 + UE5](https://github.com/jpthebaby/ModdingTutorials/wiki/UModel)
-* [Custom Unreal Engines](https://github.com/jpthebaby/ModdingTutorials/wiki/Custom-Unreal-Engines)
-* UnrealPak
-* UassetGUI
-* Asset Editor UE4
-* FModel
-* Noesis
-* Uncharted Unpacker
+- 🎮 **Marvel Spider-Man Remastered** – (*Texture Modding Video*)
+- 🔥 **Demon Slayer Hinokami Chronicles 1** – (*Texture Modding Video*)
+- 🔄 **Demon Slayer Hinokami Chronicles 1** – (*Character Swap Modding Video*)
+- 🔥 **Demon Slayer Hinokami Chronicles 2** – (*Texture Modding Guide*)
+- 🛠 **Demon Slayer Hinokami Chronicles 2** – (*Mesh Swapping Guide*)
 
+---
 
-# Additional Tools
-_(More tools + links will be shared ASAP)_
+# 🛠 Modding Resources  
+*(More tools + links will be shared ASAP)*  
 
-* AES Key Finder 2.0 - By GHFear
-* RAWTex
-* Model Researcher
+- 🌀 [**Blender Plugins**](https://github.com/jpthebaby/ModdingTutorials/wiki/Blender-Plugins)  
+- 📦 [**UModel UE4 + UE5**](https://github.com/jpthebaby/ModdingTutorials/wiki/UModel)  
+- 🎮 [**Custom Unreal Engines**](https://github.com/jpthebaby/ModdingTutorials/wiki/Custom-Unreal-Engines)  
+- 📦 **UnrealPak**  
+- 📄 **UassetGUI**  
+- 🛠 **Asset Editor UE4**  
+- 🔍 **FModel**  
+- 🔄 **Noesis**  
+- 📂 **Uncharted Unpacker**  
 
+---
 
+# 🔧 Additional Tools  
+*(More tools + links will be shared ASAP)*  
+
+- 🔑 **AES Key Finder 2.0** – By GHFear  
+- 🖼 **RAWTex**  
+- 🧩 **Model Researcher**  
+
+---
