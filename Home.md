@@ -10,8 +10,8 @@ Some will be in **Video Tutorial** format 🎥, and others will be **Documentati
 - 🎮 **Marvel Spider-Man Remastered** – (*Texture Modding Video*)
 - 🔥 [**Demon Slayer Hinokami Chronicles 1**](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-2-‐-Texture-Modding) – (*Texture Modding Guide*)
 - 🔄 [**Demon Slayer Hinokami Chronicles 1**](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-‐-Modding-Guide) – (*Character Swapping Guide*)
-- 🔥 [**Demon Slayer Hinokami Chronicles 2**]() – (*Texture Modding Guide*)
-- 🛠 [**Demon Slayer Hinokami Chronicles 2**]() – (*Character Swapping Guide*)
+- 🔥 **Demon Slayer Hinokami Chronicles 2** – (*Texture Modding Guide*)
+- 🛠 **Demon Slayer Hinokami Chronicles 2** – (*Character Swapping Guide*)
 
 ---
 
