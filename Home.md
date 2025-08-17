@@ -36,3 +36,11 @@ Some will be in **Video Tutorial** format 🎥, and others will be **Documentati
 - 🔑 **AES Key Finder 2.0** – By GHFear  
 - 🖼 **RAWTex**  
 - 🧩 **Model Researcher**  
+
+---
+# 🎉 Credits
+*(Appreciate people who contributed on wiki)*  
+
+- 🎀[JP](https://github.com/jpthebaby)
+
+- 🎀[Heuwu](https://github.com/StellarBladeModding)
