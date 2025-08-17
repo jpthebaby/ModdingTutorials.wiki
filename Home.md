@@ -38,3 +38,10 @@ Some will be in **Video Tutorial** format 🎥, and others will be **Documentati
 - 🧩 **Model Researcher**  
 
 ---
+
+# Credits
+*(Apperiate people who contributed on wiki)*  
+
+[JP](https://github.com/jpthebaby)
+
+[Heuwu](https://github.com/StellarBladeModding)
