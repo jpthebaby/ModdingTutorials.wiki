@@ -2,7 +2,7 @@
 
  → [Modding Resources](https://github.com/jpthebaby/ModdingTutorials/wiki#modding-resources)
 
- → [Additional Tools](https://github.com/jpthebaby/ModdingTutorials/wiki#additional-tools)
+ → [Additional Tools](https://github.com/jpthebaby/ModdingTutorials/wiki#-additional-tools)
 
 * **Demon Slayer Hinokami Chronicles 1**
 
