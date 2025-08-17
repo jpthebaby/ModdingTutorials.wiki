@@ -41,6 +41,6 @@ Some will be in **Video Tutorial** format 🎥, and others will be **Documentati
 # 🎉 Credits
 *(Appreciate people who contributed on wiki)*  
 
-- 🎀[JP](https://github.com/jpthebaby)
+- 💗[JP](https://github.com/jpthebaby)
 
-- 🎀[Heuwu](https://github.com/StellarBladeModding)
+- 💗[Heuwu](https://github.com/StellarBladeModding)
