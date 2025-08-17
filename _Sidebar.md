@@ -4,13 +4,13 @@
 
      → [Additional Tools](https://github.com/jpthebaby/ModdingTutorials/wiki#additional-tools)
 
-[**Demon Slayer Hinokami Chronicles 1**]
+**Demon Slayer Hinokami Chronicles 1**
 
      → [Texture Modding Guide](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-Texture-Modding)
 
      → [Character Swapping Guide](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-Modding-Guide)
 
-[**Demon Slayer Hinokami Chronicles 2**]
+**Demon Slayer Hinokami Chronicles 2**
 
      → [Texture Modding Guide](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-2--Texture-Modding)
 
