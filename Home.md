@@ -11,7 +11,7 @@ Some will be in **Video Tutorial** format 🎥, and others will be **Documentati
 - 🔥 [**Demon Slayer Hinokami Chronicles 1**](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-%E2%80%90-Texture-Modding) – (*Texture Modding Guide*)
 - 🔄 [**Demon Slayer Hinokami Chronicles 1**](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-%E2%80%90-Modding-Guide) – (*Character Swapping Guide*)
 - 🔥 [**Demon Slayer Hinokami Chronicles 2**](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-2--%E2%80%90-Texture-Modding) – (*Texture Modding Guide*)
-- 🛠 [**Demon Slayer Hinokami Chronicles 2**](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-2-Modding-Guide) – (*Character Swapping Guide*)
+- 🛠 [**Demon Slayer Hinokami Chronicles 2**](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-2-%E2%80%90-Modding-Guide) – (*Character Swapping Guide*)
 
 ---
 
