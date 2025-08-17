@@ -8,7 +8,8 @@ Some will be in **Video Tutorial** format 🎥, and others will be **Documentati
 ## 🎥 Current Tutorials  
 
 - 🎮 **Marvel Spider-Man Remastered** – (*Texture Modding Video*)
-- 🎮 **Demon Slayer Hinokami Chronicles 1 
+
+- 🎮 **Demon Slayer Hinokami Chronicles 1**
 
 - 🔥[Texture Modding Guide**](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-Modding-Guide-Part-1)
 
