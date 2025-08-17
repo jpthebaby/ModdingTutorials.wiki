@@ -6,7 +6,7 @@
 
 * **Demon Slayer Hinokami Chronicles 1**
 
- → [Texture Modding Guide](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-Texture-Modding)
+ → [Texture Modding Guide](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-%E2%80%90-Texture-Modding)
 
  → [Character Swapping Guide](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-Modding-Guide)
 
