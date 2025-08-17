@@ -1,1 +1,1 @@
-Welcome to my discord server for more support https://discord.gg/3Fmfn4Q7sk
+Welcome to my discord server for more support : https://discord.gg/3Fmfn4Q7sk
