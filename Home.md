@@ -40,7 +40,7 @@ Some will be in **Video Tutorial** format 🎥, and others will be **Documentati
 ---
 
 # 🎉 Credits
-*(Apperiate people who contributed on wiki)*  
+*(Appreciate people who contributed on wiki)*  
 
 - 🎀[JP](https://github.com/jpthebaby)
 
