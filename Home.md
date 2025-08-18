@@ -11,7 +11,7 @@ Some will be in **Video Tutorial** format 🎥, and others will be **Documentati
 |-------------------|------------------------|
 | **🕷️ Marvel Spider-Man Remastered** | [🎨 Texture Modding Tutorial](https://youtu.be/xWX4JhGhPvw) |
 | **⚔️ Demon Slayer 1 Modding Guides** | [🎨 Texture Modding Tutorial](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-Modding-Guide-Part-1)<br>[🫅🏻 Character Swap Tutorial](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-Modding-Guide-Part-2) |
-| **⚔️ Demon Slayer 2 Modding Guides** | [🎨 Texture Modding Tutorial](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-Modding-Guide-Part-1) |
+| **⚔️ Demon Slayer 2 Modding Guides** | [🎨 Texture Modding Tutorial](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-2-Modding-Guide-Part-1) |
 
 ***
 
