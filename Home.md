@@ -5,34 +5,30 @@ Some will be in **Video Tutorial** format 🎥, and others will be **Documentati
 
 ---
 
-## 🎥 Current Tutorials  
+## 🖥️ Current Tutorial Guides & Videos
 
-- 🎮 **Marvel Spider-Man Remastered** – (*Texture Modding Video*)
+| Game Name         | Modding Guides |
+|-------------------|------------------------|
+| **🕷️ Marvel Spider-Man Remastered** | [🎨 Texture Modding Tutorial](https://youtu.be/xWX4JhGhPvw) |
+| **⚔️ Demon Slayer 1 Modding Guides** | [🎨 Texture Modding Tutorial](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-Modding-Guide-Part-1)<br>[🫅🏻 Character Swap Tutorial](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-Modding-Guide-Part-2) |
+| **⚔️ Demon Slayer 2 Modding Guides** | [🎨 Texture Modding Tutorial](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-Modding-Guide-Part-1) |
 
-- 🎮 **Demon Slayer Hinokami Chronicles 1**
-
- → 🔥 [Texture Modding Guide](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-Modding-Guide-Part-1)
-
- → 🔄 [Character Swapping Guide](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-1-Modding-Guide-Part-2)
-
-- 🎮 **Demon Slayer Hinokami Chronicles 2**
-
- → 🔥 [Texture Modding Guide](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-2--%E2%80%90-Texture-Modding)
-
- → 🔄 [Character Swapping Guide](https://github.com/jpthebaby/ModdingTutorials/wiki/Demon-Slayer-Hinokami-Chronicles-2-%E2%80%90-Modding-Guide)
+***
 
 # 🛠 Modding Resources  
 *(More tools + links will be shared ASAP)*  
 
-- 🌀 [**Blender Plugins**](https://github.com/jpthebaby/ModdingTutorials/wiki/Blender-Plugins)  
-- 📦 [**UModel UE4 + UE5**](https://github.com/jpthebaby/ModdingTutorials/wiki/UModel)  
-- 🎮 [**Custom Unreal Engines**](https://github.com/jpthebaby/ModdingTutorials/wiki/Custom-Unreal-Engines)  
-- 📦 **UnrealPak**  
-- 📄 **UassetGUI**  
-- 🛠 **Asset Editor UE4**  
-- 🔍 **FModel**  
-- 🔄 **Noesis**  
-- 📂 **Uncharted Unpacker**  
+| Resources         |
+|-------------------|
+| 🌀 [**Blender Plugins**](https://github.com/jpthebaby/ModdingTutorials/wiki/Blender-Plugins)         |
+| 📦 [**UModel UE4 + UE5**](https://github.com/jpthebaby/ModdingTutorials/wiki/UModel)  |
+| 🎮 [**Custom Unreal Engines**](https://github.com/jpthebaby/ModdingTutorials/wiki/Custom-Unreal-Engines)  |
+| 📦 **UnrealPak**  |
+| 📄 **UassetGUI** |
+| 🛠 **Asset Editor UE4** |
+| 🔍 **FModel** |
+| 🔄 **Noesis** |
+| 📂 **Uncharted Unpacker**|
 
 ---
 
