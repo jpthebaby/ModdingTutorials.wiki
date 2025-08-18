@@ -10,65 +10,71 @@ In this example, we’ll change color of Shinobu Academy Outfit!
 - [**FModel**](https://fmodel.app) – For extracting meshes.  
 - [**Demon Slayer 2 Mapping File**](https://mega.nz/file/2oYyTTDZ#_6FurHAycBcHQgQ2v0C8_gKmZsde_kuYraUmWJLLMf4) - To View / Export game files.
 - **Unreal Engine 5.3.2** – For repacking mods.  
+      <br><img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%201.png" alt="alt" width="600">
 
 ---
 
-## 📂 Steps  
+## 📂 Steps to change Textures
 
-1. **Open UModel**  
-   - Navigate to:  
-     ```
-     DemonSlayer/Content/Paks
-     ```  
-   - Enable **Override Game Detection** → Unreal Engine 4, Select **Unreal Engine 4.25 Plus**, Platform → **PC**.  
+### 1. **Open FModel**  
+   - Locate the game pak files and add it to FModel directory also select **UE5_3** in Unreal Engine Version:  
+ <br><img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%202.png" alt="alt" width="800">
 
-      <img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/1%20Demon%20Slayer%201.png" alt="alt" width="800">
+### 2. **Add Mapping File**  
+   - Go to settings then enable Local Mapping file
+   - Choose DemonSlayer2.usmap file and then Click OK  
+ <br><img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%203.png" alt="alt" width="800">
 
-   - Save Folder Packages for the **P0012_Rengoku** and **P0015_Obanai** into a dedicated folder (e.g., `CharacterSwap`).  
+### 3. **Export Textures**  
+_For this tutorial I am exporting P0011 - Shinobu Academy Outfit Textures_  
 
-2. **Copy Mesh Address**  
-   - Open **Asset Editor**, import Rengoku’s mesh **(SK_P0012_V00_C02)**, and copy its **Mesh Address** + **File Name**.  
-`/Game/Art/Model/Plc/P0012_Kyoujuro/V00/C02/Mesh/SK_P0012_V00_C02`
-
-      <img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/2%20Demon%20Slayer%201.png" alt="alt" width="800">
-
-3. **Modify Obanai’s Files**  
-   - Import Obanai’s mesh **(SK_P0015_V00_C00)** into **Asset Editor**.  
-   - Replace its **Mesh Address** with Rengoku’s copied address.  
-`/Game/Art/Model/Plc/P0015_Obanai/V00/C02/Mesh/SK_P0015_V00_C00`
-to 
-`/Game/Art/Model/Plc/P0012_Kyoujuro/V00/C02/Mesh/SK_P0012_V00_C02`
-
-      <img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/3%20Demon%20Slayer%201.png" alt="alt" width="800">
-
-      <img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/4%20Demon%20Slayer%201.png" alt="alt" width="800">
-
-   - Scroll down and Change the text before Skeletal Mesh from `SK_P0015_V00_C00` to `SK_P0012_V00_C02`.
-   - Rename the Obanai's mesh name **(SK_P0015_V00_C00)** to **(SK_P0012_V00_C02)**.  
-
-      <img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/5%20Demon%20Slayer%201.png" alt="Image 1" width="800">
-
-      <img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/6%20Demon%20Slayer%201.png" alt="Image 2" width="800">
+   - Rightclick the respective Textures and click Save Texture  
+ <br><img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%204.png" alt="alt" width="800">
+ 
+### 4. **Edit the Textures**  
+   - Modify the Exported Textures by using any image editing applications.
+   - For this guide the Yellow Color changed to Blue Color  
+ <br><img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%205.png" alt="alt" width="400">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%206.png" alt="alt" width="400">
 
 
-   - Save changes.  
+### 5. **Import Modified Textures into UE 5.3.2**  
+   - Open Unreal Engine 5.3.2 and create Empty Project
+   - Then import images into UE with the same folder strucuture as like in FModel.  
+ <br><img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%207.png" alt="alt" width="800">
 
-4. **Replace & Repack**  
-   - Move modified Obanai files into Rengoku’s folder.  
-   - Open **UnrealPak Folder**, drag your modified folder into **Unrealpak-with-compression.bat**, and a new **`.pak`** file is created.
-   - Place the `.pak` file inside the below folder:  
+### 6. **Unreal Engine Settings**
+   - Go to **Edit** → **Editor Preferences**, and in the search bar type **Chunk**.
+   - **Allow Chunk ID Assignments**.  
+ <br><img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%208.png" alt="alt" width="800"><br>
+   - Go to Edit → Project Settings → Packaging and enable **Use IO Store** option.  
+ <br><img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%209.png" alt="alt" width="800">
 
-     ```
-     C:\SteamLibrary\steamapps\common\Demon Slayer\APK\Content\Paks\~mods
-     ```  
+### 7. **Assing Chunk ID**
+   - Rightclick the modified Texture → **Asset Actions** → **Assign to Chunk**
+   - Enter the **Chunk ID**. The value can be from **1** to **300**.  
+ <br><img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%2010.png" alt="alt" width="800">
 
-5. **Test In-Game**  
-   - Launch Demon Slayer: Hinokami Chronicles.  
-   - Select Rengoku → Outfit 2 → You’ll now play as **Obanai** 🎉.  
+### 8. **Pack the Modified Textures**
+   - Go to **Platforms **→ **Windows **→ **Package Project**.
+   - Make sure to select **Shipping** option either in **Project setting**s or in **Binary Configuration**.  
+ <br><img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%2011.png" alt="alt" width="800">
 
+### 9. **Rename the Pak files**
+   - Once Packaging done rename the files. Names can be user defined but make sure to add `_P` at the end. _(If not mod will not work)_.  
+ <br><img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%2012.png" alt="alt" width="500">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%2013.png" alt="alt" width="500">
+
+### 10. **Move the Mod files**
+   - Once Renamed make a new directory called `~mods` on the location where pak files are located.  
+ <br><img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%2014.png" alt="alt" width="800">
+
+   - Move the renamed Pak files to this `~mods` directory.  
+ <br><img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%2015.png" alt="alt" width="800">
+   - Launch the Game
+   - The new modified textures were loaded to game.  
+ <br><img src="https://github.com/jpthebaby/ModdingTutorials/blob/main/Reference%20Images/Demon%20Slayer%202%20Texture%20Modding%2016.png" alt="alt" width="800">
 ---
 
 ## 🎥 Video Tutorial  
-[![Character Swap Tutorial](https://img.youtube.com/vi/oofZIY5ZYpM/0.jpg)](www.youtube.com/watch?v=oofZIY5ZYpM)  
+[![Demon Slayer 2 Texture Modding Tutorial](https://img.youtube.com/vi/RUvQTbNvhjQ/0.jpg)](https://youtu.be/RUvQTbNvhjQ)  
 
 ---
