@@ -1,6 +1,6 @@
 # 🔄 Texture Modding Tutorial – Demon Slayer: Hinokami Chronicles 2
 ## 🛠 Tools Required  
-- <a href="https://fmodel.app" target="_blank">FModel</a> – For extracting meshes.  
+- [**FModel**](https://fmodel.app) – For extracting meshes.   
 - [**Demon Slayer 2 Mapping File**](https://mega.nz/file/2oYyTTDZ#_6FurHAycBcHQgQ2v0C8_gKmZsde_kuYraUmWJLLMf4) – To View / Export game files.
 - [**Example Project**](https://mega.nz/file/ux5QGZDS#tRbCIitvHrwhP1JEbTpHrbdXO9K5qDX5rjiPnl-TXoI) – Which is made in this Tutorial for Reference
 - [**Unreal Engine 5.3.2**](https://www.unrealengine.com/en-US/download) – For Repacking mods.  
