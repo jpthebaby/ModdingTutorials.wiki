@@ -1,4 +1,4 @@
-# 🔄 Texture Modding Tutorial – Demon Slayer: Hinokami Chronicles 2
+# 🎨 Texture Modding Tutorial – Demon Slayer: Hinokami Chronicles 2
 ## 🛠 Tools Required  
 - [**FModel**](https://fmodel.app) – For extracting meshes.   
 - [**Demon Slayer 2 Mapping File**](https://mega.nz/file/2oYyTTDZ#_6FurHAycBcHQgQ2v0C8_gKmZsde_kuYraUmWJLLMf4) – To View / Export game files.
