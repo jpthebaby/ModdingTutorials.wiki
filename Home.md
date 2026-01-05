@@ -42,7 +42,8 @@ Some will be in **Video Tutorial** format 🎥, and others will be **Documentati
 ---
 # 🎉 Credits
 *(Appreciate people who contributed on wiki)*  
+| Contributer         |
+|-------------------|
+| - 💗[**JP**](https://github.com/jpthebaby)    |
 
-- 💗[JP](https://github.com/jpthebaby)
-
-- 💗[HeartBee.(Heuwu)](https://github.com/StellarBladeModding)
+| - 💗[**HeartBee.(Heuwu)**](https://github.com/StellarBladeModding) |
