@@ -72,6 +72,8 @@ _For this tutorial I am exporting `P0011 - Shinobu Academy Outfit` Textures_
 ## 🎥 Video Tutorial  
   - If the tutorial is not clear then watch the below Video Guide.
 
+[Link To Texture Modding Tutorial](https://youtu.be/RUvQTbNvhjQ?si=b_lQMJJ9Y4NB34zQ) 
+
 [![Demon Slayer 2 Texture Modding Tutorial](https://img.youtube.com/vi/RUvQTbNvhjQ/0.jpg)](https://youtu.be/RUvQTbNvhjQ)  
 
 ---
