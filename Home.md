@@ -45,4 +45,4 @@ Some will be in **Video Tutorial** format 🎥, and others will be **Documentati
 
 - 💗[JP](https://github.com/jpthebaby)
 
-- 💗[HeartBee.Heuwu](https://github.com/StellarBladeModding)
+- 💗[HeartBee.(Heuwu)](https://github.com/StellarBladeModding)
