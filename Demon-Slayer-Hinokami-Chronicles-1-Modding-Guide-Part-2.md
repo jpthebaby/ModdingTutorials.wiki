@@ -69,7 +69,7 @@ to
 ---
 
 ## 🎥 Video Tutorial  
-[Link](https://www.youtube.com/watch?v=oofZIY5ZYpM)
+[Link to Character Swap Tutorial](https://www.youtube.com/watch?v=oofZIY5ZYpM)
 
 [![Character Swap Tutorial](https://img.youtube.com/vi/oofZIY5ZYpM/0.jpg)](www.youtube.com/watch?v=oofZIY5ZYpM)  
 
