@@ -39,3 +39,9 @@ Inside, you’ll find `Content/Art/` with your cooked textures.
 Copy this folder into your UnrealPak working directory under `APK/Content/Art/`.  
 Drag this folder into `UnrealPak-with-compression.bat`.  
 Your new `.pak` mod is now ready to use in Demon Slayer: Hinokami Chronicles! 🎉
+
+## 🎥 Video Tutorial  
+
+[Link to Texture Modding Tutorial](https://youtu.be/Dyakik31Tfo?si=PxLVNL2KZNnPJrNa)
+![Texture_Modding_Tutorial1](https://github.com/user-attachments/assets/ff372cb2-7fa9-45b7-89fa-84a182a879a1)
+
