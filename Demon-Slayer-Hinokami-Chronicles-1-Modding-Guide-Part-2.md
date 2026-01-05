@@ -71,6 +71,7 @@ to
 ## 🎥 Video Tutorial  
 [Link to Character Swap Tutorial](https://www.youtube.com/watch?v=oofZIY5ZYpM)
 
-[![Character Swap Tutorial](https://img.youtube.com/vi/oofZIY5ZYpM/0.jpg)](www.youtube.com/watch?v=oofZIY5ZYpM)  
+![Character_Swap_Modding_Tutorial1](https://github.com/user-attachments/assets/6947ffb4-5973-411a-9dd7-58554f16f116)
+
 
 ---
